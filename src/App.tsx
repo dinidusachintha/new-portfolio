@@ -14,7 +14,6 @@ import Hero from "./components/Hero";
 import AboutSection from "./components/AboutSection";
 import ExperienceTimeline from "./components/ExperienceTimeline";
 import TechStack from "./components/TechStack";
-import VideoBanner from "./components/VideoBanner";
 import LeisureSection from "./components/LeisureSection";
 import FlyingHeading from "./components/FlyingHeading";
 import MobileSidebar from "./components/MobileSidebar";
@@ -756,9 +755,6 @@ export default function App() {
 
             {/* 06 / Beyond the Code — The Human Side (White Background) */}
             <LeisureSection />
-
-            {/* Cinematic Video Showcase */}
-            <VideoBanner />
 
             {/* 07 // Initiate Collaboration Section */}
             <section className="section container contact-section" id="contact">
