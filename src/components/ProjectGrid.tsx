@@ -605,6 +605,7 @@ export default function ProjectGrid({
                   ref={(el) => {
                     cardWrapRefs.current[index] = el;
                   }}
+                  data-cur="view"
                   onClick={(e) => {
                     e.stopPropagation();
                     if (hasMovedRef.current) return;
@@ -698,6 +699,7 @@ export default function ProjectGrid({
           {filteredProjects.map((project) => (
             <div
               key={project.id}
+              data-cur="view"
               onClick={() => handleSelectProject(project, "demo")}
               className="w-full h-full cursor-pointer flex"
             >

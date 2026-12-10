@@ -14,7 +14,6 @@ import Hero from "./components/Hero";
 import AboutSection from "./components/AboutSection";
 import ExperienceTimeline from "./components/ExperienceTimeline";
 import TechStack from "./components/TechStack";
-import VideoBanner from "./components/VideoBanner";
 import LeisureSection from "./components/LeisureSection";
 import FlyingHeading from "./components/FlyingHeading";
 import MobileSidebar from "./components/MobileSidebar";
@@ -28,6 +27,8 @@ import TextReveal3D from "./components/TextReveal3D";
 import ProjectGridSkeleton from "./components/skeletons/ProjectGridSkeleton";
 import BlogPageSkeleton from "./components/skeletons/BlogPageSkeleton";
 import { useSmoothScroll, type LenisScrollEvent } from "./hooks/useSmoothScroll";
+
+import CustomCursor from "./components/CustomCursor";
 
 const ProjectDialog = lazy(() => import("./components/ProjectDialog"));
 const BlogPage = lazy(() => import("./components/BlogPage"));
@@ -626,6 +627,9 @@ export default function App() {
 
   return (
     <div className={`site-shell ${loaded ? "is-loaded" : ""}`}>
+      {/* Premium Smart Cursor - Morphological 5 States */}
+      <CustomCursor />
+
       {/* Stars Converge Into Globe Intro Loader */}
       {!introComplete && (
         <IntroLoader
@@ -751,9 +755,6 @@ export default function App() {
 
             {/* 06 / Beyond the Code — The Human Side (White Background) */}
             <LeisureSection />
-
-            {/* Cinematic Video Showcase */}
-            <VideoBanner />
 
             {/* 07 // Initiate Collaboration Section */}
             <section className="section container contact-section" id="contact">
